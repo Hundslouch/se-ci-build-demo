@@ -1,0 +1,22 @@
+# Binaries
+/se-ci-build-demo
+/se-ci-build-demo.exe
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test / coverage
+*.test
+*.out
+coverage.out
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Local build dirs
+/dist/
+/bin/
